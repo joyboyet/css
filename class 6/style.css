@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.go{
+    background-color: red;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 50%;
+    font-size: 30px;
+    position: fixed;
+    z-index: 100;
+    bottom: 100px;
+    left: 20px;
+}
+
+NAV{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    position: sticky;
+    top: 0px;
+}
+/* coordinates Top Right Bottom Left */
+
+NAV h1{
+
+color: brown;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin-left: 30px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: brown;
+}
+
+nav button{
+    padding: 10px 20px ;
+    background-color: brown;
+    color: aliceblue;
+    border: none;
+    border-radius: 8px;
+}
+
+.absolute{
+    height: 70px;
+    background-color: red;
+    width: 70px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+#absolute1{
+    background-color: blue;
+    top: 170px;
+    left: 750px;
+}
+
+#absolute2{
+    background-color: blueviolet;
+    top: 250px;
+    left: 690px;
+}
+
+#absolute3{
+    background-color: black;
+    top: 350px;
+    left: 690px;
+}
+
+#absolute4{
+    background-color: green;
+    top: 450px;
+    left: 750px;
+}
+
+#absolute5{
+    background-color: gold;
+    top: 170px;
+    right: 600px;
+}
+#absolute6{
+    background-color: rgb(235, 73, 23);
+    top: 260px;
+    right: 550px;
+}
+
+#absolute7{
+    background-color: purple;
+    top: 360px;
+    right: 550px;
+}
+    #absolute8{
+    background-color: rgb(85, 23, 185);
+    top: 460px;
+    right: 600px;
+}
+
+
+
+
+.relative img{
+    position: relative;
+    width: 15%;
+    top: 150px;
+    left: 800px;
+    
+}
+

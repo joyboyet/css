@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.flex-container{
+    display: flex;
+    gap: 40px;
+    background-color: greenyellow;
+    padding: 50px 200px;
+}
+/* parent child selector  */
+.flex-item{
+    background-color: brown;
+    padding: 30px;
+    border-radius: 30px;
+
+    
+}
+.flex-item img{
+    width: 100%;
+    border-radius: 30px;
+}
+.flex-item h1{
+    color: blue;
+    text-align: center;
+}
+.flex-item p{
+    color: blue;
+    text-align: center;
+    line-height: 1.5;
+}
+.flex-item button{
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    color: brown;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+/* pseudo classes */
+.flex-item button:hover{
+background-color: transparent;
+color: white;
+border: 1px solid white;
+}
